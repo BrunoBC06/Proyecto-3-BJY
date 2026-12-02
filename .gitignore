@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+site/media/
+site/datos.geojson
+site/resumen.json
