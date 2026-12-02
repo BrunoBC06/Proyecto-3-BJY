@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="OSMTracker for Android™ - https://github.com/labexp/osmtracker-android" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd ">
+	<metadata>
+		<name>Parada buses taxis</name>
+		<keywords>osmtracker</keywords>
+	</metadata>
+	<wpt lat="10.029371666666666" lon="-84.29159499999999">
+		<ele>835.8</ele>
+		<time>2026-10-05T22:06:24Z</time>
+		<name><![CDATA[Bus stop]]></name>
+		<sat>17</sat>
+	</wpt>
+	<trk>
+		<name><![CDATA[Tracked with OSMTracker for Android™]]></name>
+		<trkseg>
+			<trkpt lat="10.02921" lon="-84.29141666666668">
+				<ele>843.1999999999999</ele>
+				<time>2026-10-05T22:06:23Z</time>
+				<extensions>
+					<speed>1.2322449684143066</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029266666666667" lon="-84.29146833333334">
+				<ele>839.0</ele>
+				<time>2026-10-05T22:06:23Z</time>
+				<extensions>
+					<speed>1.5312986373901367</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029371666666666" lon="-84.29159499999999">
+				<ele>835.8</ele>
+				<time>2026-10-05T22:06:24Z</time>
+				<extensions>
+					<speed>0.4766327738761902</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029371666666666" lon="-84.29159499999999">
+				<ele>835.8</ele>
+				<time>2026-10-05T22:06:24Z</time>
+				<extensions>
+					<speed>0.4766327738761902</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029436666666667" lon="-84.29166333333333">
+				<ele>834.0</ele>
+				<time>2026-10-05T22:06:25Z</time>
+				<extensions>
+					<speed>0.3484669327735901</speed>
+				</extensions>
+			</trkpt>
+		</trkseg>
+	</trk>
+</gpx>

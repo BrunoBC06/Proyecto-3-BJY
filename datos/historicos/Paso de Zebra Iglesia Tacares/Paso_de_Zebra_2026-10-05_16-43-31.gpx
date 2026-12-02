@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="OSMTracker for Android™ - https://github.com/labexp/osmtracker-android" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd ">
+	<metadata>
+		<name>Paso de Zebra</name>
+		<keywords>osmtracker</keywords>
+		<desc>Tacares centro, hacía la escuela, Suroeste a Noroeste</desc>
+	</metadata>
+	<wpt lat="10.028906666666668" lon="-84.29105333333334">
+		<ele>810.5999999999999</ele>
+		<time>2026-10-05T22:43:35Z</time>
+		<name><![CDATA[Zebra crossing]]></name>
+		<sat>20</sat>
+	</wpt>
+	<trk>
+		<name><![CDATA[Tracked with OSMTracker for Android™]]></name>
+		<trkseg>
+			<trkpt lat="10.02899" lon="-84.29112666666667">
+				<ele>808.5999999999999</ele>
+				<time>2026-10-05T22:43:33Z</time>
+				<extensions>
+					<speed>0.14257805049419403</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028978333333333" lon="-84.29110333333334">
+				<ele>808.6999999999999</ele>
+				<time>2026-10-05T22:43:34Z</time>
+				<extensions>
+					<speed>0.07823777943849564</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028945" lon="-84.29110666666665">
+				<ele>809.0</ele>
+				<time>2026-10-05T22:43:34Z</time>
+				<extensions>
+					<speed>0.08081138879060745</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028906666666668" lon="-84.29105333333334">
+				<ele>810.5999999999999</ele>
+				<time>2026-10-05T22:43:35Z</time>
+				<extensions>
+					<speed>0.09059111028909683</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028906666666668" lon="-84.29105333333334">
+				<ele>810.5999999999999</ele>
+				<time>2026-10-05T22:43:35Z</time>
+				<extensions>
+					<speed>0.09059111028909683</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028896666666666" lon="-84.29104666666666">
+				<ele>810.5</ele>
+				<time>2026-10-05T22:43:36Z</time>
+				<extensions>
+					<speed>0.08750277757644653</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028891666666668" lon="-84.291045">
+				<ele>810.1999999999999</ele>
+				<time>2026-10-05T22:43:37Z</time>
+				<extensions>
+					<speed>0.0519869439303875</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028885" lon="-84.29104333333335">
+				<ele>810.0999999999999</ele>
+				<time>2026-10-05T22:43:38Z</time>
+				<extensions>
+					<speed>0.043236665427684784</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.02888" lon="-84.29104166666666">
+				<ele>810.1999999999999</ele>
+				<time>2026-10-05T22:43:39Z</time>
+				<extensions>
+					<speed>0.03294222056865692</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028875" lon="-84.29102833333333">
+				<ele>810.0999999999999</ele>
+				<time>2026-10-05T22:43:40Z</time>
+				<extensions>
+					<speed>0.0020588887855410576</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028876666666667" lon="-84.29103666666667">
+				<ele>810.3</ele>
+				<time>2026-10-05T22:43:42Z</time>
+				<extensions>
+					<speed>0.20074166357517242</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028888333333333" lon="-84.29103833333332">
+				<ele>810.4</ele>
+				<time>2026-10-05T22:43:43Z</time>
+				<extensions>
+					<speed>1.0103996992111206</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028898333333332" lon="-84.29104166666666">
+				<ele>810.5999999999999</ele>
+				<time>2026-10-05T22:43:44Z</time>
+				<extensions>
+					<speed>1.1318742036819458</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028911666666666" lon="-84.29104166666666">
+				<ele>810.6999999999999</ele>
+				<time>2026-10-05T22:43:45Z</time>
+				<extensions>
+					<speed>1.2039352655410767</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028926666666667" lon="-84.29103500000001">
+				<ele>810.9</ele>
+				<time>2026-10-05T22:43:46Z</time>
+				<extensions>
+					<speed>1.1745960712432861</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028938333333334" lon="-84.29102999999999">
+				<ele>810.9</ele>
+				<time>2026-10-05T22:43:47Z</time>
+				<extensions>
+					<speed>0.958412766456604</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.02895" lon="-84.29102499999999">
+				<ele>811.0</ele>
+				<time>2026-10-05T22:43:48Z</time>
+				<extensions>
+					<speed>1.0587836503982544</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028961666666667" lon="-84.29102333333334">
+				<ele>811.0999999999999</ele>
+				<time>2026-10-05T22:43:49Z</time>
+				<extensions>
+					<speed>0.8075991868972778</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028961666666667" lon="-84.29102499999999">
+				<ele>811.0</ele>
+				<time>2026-10-05T22:43:50Z</time>
+				<extensions>
+					<speed>0.4704561233520508</speed>
+				</extensions>
+			</trkpt>
+		</trkseg>
+	</trk>
+</gpx>

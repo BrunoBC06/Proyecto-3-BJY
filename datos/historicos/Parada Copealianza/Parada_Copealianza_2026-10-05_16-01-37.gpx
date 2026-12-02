@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="OSMTracker for Android™ - https://github.com/labexp/osmtracker-android" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd ">
+	<metadata>
+		<name>Parada Copealianza</name>
+		<keywords>osmtracker</keywords>
+	</metadata>
+	<wpt lat="10.029896666666668" lon="-84.29099666666667">
+		<ele>833.9</ele>
+		<time>2026-10-05T22:01:41Z</time>
+		<name><![CDATA[Bus stop]]></name>
+		<sat>10</sat>
+	</wpt>
+	<trk>
+		<name><![CDATA[Tracked with OSMTracker for Android™]]></name>
+		<trkseg>
+			<trkpt lat="10.029878333333333" lon="-84.29096333333334">
+				<ele>841.8</ele>
+				<time>2026-10-05T22:01:40Z</time>
+				<extensions>
+					<speed>0.9846636056900024</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029878333333333" lon="-84.29099333333333">
+				<ele>836.5999999999999</ele>
+				<time>2026-10-05T22:01:40Z</time>
+				<extensions>
+					<speed>0.9414269328117371</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029896666666668" lon="-84.29099666666667">
+				<ele>833.9</ele>
+				<time>2026-10-05T22:01:41Z</time>
+				<extensions>
+					<speed>0.5342816710472107</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029896666666668" lon="-84.29099666666667">
+				<ele>833.9</ele>
+				<time>2026-10-05T22:01:41Z</time>
+				<extensions>
+					<speed>0.5342816710472107</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029905000000001" lon="-84.29101">
+				<ele>832.3</ele>
+				<time>2026-10-05T22:01:42Z</time>
+				<extensions>
+					<speed>0.5512675046920776</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029913333333333" lon="-84.29103166666667">
+				<ele>831.0999999999999</ele>
+				<time>2026-10-05T22:01:43Z</time>
+				<extensions>
+					<speed>0.4184691607952118</speed>
+				</extensions>
+			</trkpt>
+		</trkseg>
+	</trk>
+</gpx>

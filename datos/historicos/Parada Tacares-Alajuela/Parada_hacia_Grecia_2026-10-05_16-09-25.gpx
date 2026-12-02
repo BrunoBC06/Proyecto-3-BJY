@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="OSMTracker for Android™ - https://github.com/labexp/osmtracker-android" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd ">
+	<metadata>
+		<name>Parada hacia Grecia</name>
+		<keywords>osmtracker</keywords>
+	</metadata>
+	<trk>
+		<name><![CDATA[Tracked with OSMTracker for Android™]]></name>
+		<trkseg>
+			<trkpt lat="10.029531666666665" lon="-84.29148666666667">
+				<ele>803.0</ele>
+				<time>2026-10-05T22:09:28Z</time>
+				<extensions>
+					<speed>0.21309499442577362</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029476666666666" lon="-84.29155">
+				<ele>814.8</ele>
+				<time>2026-10-05T22:09:28Z</time>
+				<extensions>
+					<speed>0.1374308317899704</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029425" lon="-84.29166">
+				<ele>822.0</ele>
+				<time>2026-10-05T22:09:29Z</time>
+				<extensions>
+					<speed>0.25530222058296204</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029425" lon="-84.29166">
+				<ele>822.0</ele>
+				<time>2026-10-05T22:09:29Z</time>
+				<extensions>
+					<speed>0.25530222058296204</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029358333333333" lon="-84.29170166666667">
+				<ele>827.1999999999999</ele>
+				<time>2026-10-05T22:09:30Z</time>
+				<extensions>
+					<speed>0.14206333458423615</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029336666666667" lon="-84.29171833333334">
+				<ele>829.3</ele>
+				<time>2026-10-05T22:09:31Z</time>
+				<extensions>
+					<speed>0.13537193834781647</speed>
+				</extensions>
+			</trkpt>
+		</trkseg>
+	</trk>
+</gpx>
