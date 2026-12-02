@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="OSMTracker for Android™ - https://github.com/labexp/osmtracker-android" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd ">
+	<metadata>
+		<name>Hidrante</name>
+		<keywords>osmtracker</keywords>
+		<keywords>fire_hydrant:type=pillar</keywords>
+	</metadata>
+	<trk>
+		<name><![CDATA[Tracked with OSMTracker for Android™]]></name>
+		<trkseg>
+			<trkpt lat="10.028548333333333" lon="-84.29311833333334">
+				<ele>819.5</ele>
+				<time>2026-10-05T22:30:35Z</time>
+				<extensions>
+					<speed>0.005147222429513931</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.02855" lon="-84.293115">
+				<ele>819.4</ele>
+				<time>2026-10-05T22:30:36Z</time>
+				<extensions>
+					<speed>0.13846027851104736</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.02855" lon="-84.293115">
+				<ele>819.4</ele>
+				<time>2026-10-05T22:30:37Z</time>
+				<extensions>
+					<speed>0.15493139624595642</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.028545000000001" lon="-84.29311000000001">
+				<ele>819.1999999999999</ele>
+				<time>2026-10-05T22:30:37Z</time>
+				<extensions>
+					<speed>0.05713416635990143</speed>
+				</extensions>
+			</trkpt>
+		</trkseg>
+	</trk>
+</gpx>

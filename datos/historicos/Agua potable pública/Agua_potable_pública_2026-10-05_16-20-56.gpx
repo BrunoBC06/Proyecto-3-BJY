@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="OSMTracker for Android™ - https://github.com/labexp/osmtracker-android" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd ">
+	<metadata>
+		<name>Agua potable pública</name>
+		<keywords>osmtracker</keywords>
+	</metadata>
+	<wpt lat="10.029131666666666" lon="-84.29145666666666">
+		<ele>821.9</ele>
+		<time>2026-10-05T22:21:11Z</time>
+		<name><![CDATA[Water]]></name>
+		<sat>27</sat>
+	</wpt>
+	<trk>
+		<name><![CDATA[Tracked with OSMTracker for Android™]]></name>
+		<trkseg>
+			<trkpt lat="10.02914" lon="-84.29165333333334">
+				<ele>800.5999999999999</ele>
+				<time>2026-10-05T22:20:58Z</time>
+				<extensions>
+					<speed>0.497736394405365</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029146666666666" lon="-84.29155166666666">
+				<ele>811.5999999999999</ele>
+				<time>2026-10-05T22:20:58Z</time>
+				<extensions>
+					<speed>0.3716294467449188</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029148333333334" lon="-84.29154833333332">
+				<ele>811.6999999999999</ele>
+				<time>2026-10-05T22:20:59Z</time>
+				<extensions>
+					<speed>0.3664822280406952</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.02914" lon="-84.29153999999998">
+				<ele>811.5</ele>
+				<time>2026-10-05T22:20:59Z</time>
+				<extensions>
+					<speed>0.23265443742275238</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.02913" lon="-84.29150999999999">
+				<ele>815.4</ele>
+				<time>2026-10-05T22:21:00Z</time>
+				<extensions>
+					<speed>0.18272638320922852</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029126666666667" lon="-84.29148833333332">
+				<ele>817.8</ele>
+				<time>2026-10-05T22:21:01Z</time>
+				<extensions>
+					<speed>0.12147444486618042</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029123333333333" lon="-84.29147833333333">
+				<ele>818.6999999999999</ele>
+				<time>2026-10-05T22:21:02Z</time>
+				<extensions>
+					<speed>0.09676777571439743</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029123333333333" lon="-84.29147166666668">
+				<ele>819.3</ele>
+				<time>2026-10-05T22:21:03Z</time>
+				<extensions>
+					<speed>0.05867833271622658</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029133333333334" lon="-84.29145666666666">
+				<ele>820.1999999999999</ele>
+				<time>2026-10-05T22:21:04Z</time>
+				<extensions>
+					<speed>0.022647777572274208</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029133333333334" lon="-84.29145500000001">
+				<ele>820.8</ele>
+				<time>2026-10-05T22:21:06Z</time>
+				<extensions>
+					<speed>0.11529777944087982</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029133333333334" lon="-84.29145500000001">
+				<ele>821.1999999999999</ele>
+				<time>2026-10-05T22:21:07Z</time>
+				<extensions>
+					<speed>0.05044277757406235</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029133333333334" lon="-84.29145500000001">
+				<ele>821.5</ele>
+				<time>2026-10-05T22:21:08Z</time>
+				<extensions>
+					<speed>0.02470666728913784</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029133333333334" lon="-84.29145500000001">
+				<ele>821.6999999999999</ele>
+				<time>2026-10-05T22:21:09Z</time>
+				<extensions>
+					<speed>0.05764888972043991</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029131666666666" lon="-84.29145666666666">
+				<ele>821.8</ele>
+				<time>2026-10-05T22:21:10Z</time>
+				<extensions>
+					<speed>0.0761788859963417</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029131666666666" lon="-84.29145666666666">
+				<ele>821.9</ele>
+				<time>2026-10-05T22:21:11Z</time>
+				<extensions>
+					<speed>0.046839721500873566</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029131666666666" lon="-84.29145666666666">
+				<ele>821.9</ele>
+				<time>2026-10-05T22:21:11Z</time>
+				<extensions>
+					<speed>0.046839721500873566</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.02913" lon="-84.29145666666666">
+				<ele>821.8</ele>
+				<time>2026-10-05T22:21:12Z</time>
+				<extensions>
+					<speed>0.035001110285520554</speed>
+				</extensions>
+			</trkpt>
+		</trkseg>
+	</trk>
+</gpx>

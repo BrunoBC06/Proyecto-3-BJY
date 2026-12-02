@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="OSMTracker for Android™ - https://github.com/labexp/osmtracker-android" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd ">
+	<metadata>
+		<name>Banca acueducto</name>
+		<keywords>osmtracker</keywords>
+	</metadata>
+	<wpt lat="10.029038333333334" lon="-84.29164833333334">
+		<ele>804.1999999999999</ele>
+		<time>2026-10-05T22:42:08Z</time>
+		<name><![CDATA[Bench]]></name>
+		<sat>16</sat>
+	</wpt>
+	<trk>
+		<name><![CDATA[Tracked with OSMTracker for Android™]]></name>
+		<trkseg>
+			<trkpt lat="10.028960000000001" lon="-84.29182166666666">
+				<ele>800.6999999999999</ele>
+				<time>2026-10-05T22:42:07Z</time>
+				<extensions>
+					<speed>0.23419861495494843</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029003333333332" lon="-84.29173999999999">
+				<ele>797.6999999999999</ele>
+				<time>2026-10-05T22:42:07Z</time>
+				<extensions>
+					<speed>0.03448639065027237</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029005000000002" lon="-84.29172666666666">
+				<ele>798.5999999999999</ele>
+				<time>2026-10-05T22:42:08Z</time>
+				<extensions>
+					<speed>0.09882666915655136</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029038333333334" lon="-84.29164833333334">
+				<ele>804.1999999999999</ele>
+				<time>2026-10-05T22:42:08Z</time>
+				<extensions>
+					<speed>0.06742861121892929</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029038333333334" lon="-84.29164833333334">
+				<ele>804.1999999999999</ele>
+				<time>2026-10-05T22:42:08Z</time>
+				<extensions>
+					<speed>0.06742861121892929</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029061666666667" lon="-84.29162833333334">
+				<ele>806.1999999999999</ele>
+				<time>2026-10-05T22:42:09Z</time>
+				<extensions>
+					<speed>0.05713416635990143</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029058333333333" lon="-84.29161833333335">
+				<ele>809.4</ele>
+				<time>2026-10-05T22:42:10Z</time>
+				<extensions>
+					<speed>0.03603055700659752</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029065000000001" lon="-84.29161833333335">
+				<ele>808.6999999999999</ele>
+				<time>2026-10-05T22:42:11Z</time>
+				<extensions>
+					<speed>0.016985833644866943</speed>
+				</extensions>
+			</trkpt>
+		</trkseg>
+	</trk>
+</gpx>

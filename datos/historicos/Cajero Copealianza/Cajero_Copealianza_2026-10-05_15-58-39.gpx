@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="OSMTracker for Android™ - https://github.com/labexp/osmtracker-android" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd ">
+	<metadata>
+		<name>Cajero Copealianza</name>
+		<keywords>osmtracker</keywords>
+	</metadata>
+	<wpt lat="10.029761666666667" lon="-84.29155">
+		<ele>832.6999999999999</ele>
+		<time>2026-10-05T21:58:46Z</time>
+		<name><![CDATA[ATM]]></name>
+		<sat>18</sat>
+	</wpt>
+	<trk>
+		<name><![CDATA[Tracked with OSMTracker for Android™]]></name>
+		<trkseg>
+			<trkpt lat="10.029738333333334" lon="-84.29155833333334">
+				<ele>883.4</ele>
+				<time>2026-10-05T21:58:41Z</time>
+				<extensions>
+					<speed>0.0</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029736666666668" lon="-84.29157666666667">
+				<ele>835.8</ele>
+				<time>2026-10-05T21:58:42Z</time>
+				<extensions>
+					<speed>1.0258413553237915</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029733333333333" lon="-84.29157666666667">
+				<ele>831.9</ele>
+				<time>2026-10-05T21:58:42Z</time>
+				<extensions>
+					<speed>0.5934747457504272</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029745" lon="-84.29157166666667">
+				<ele>830.6999999999999</ele>
+				<time>2026-10-05T21:58:43Z</time>
+				<extensions>
+					<speed>0.4359697103500366</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029753333333334" lon="-84.29155999999999">
+				<ele>831.3</ele>
+				<time>2026-10-05T21:58:44Z</time>
+				<extensions>
+					<speed>0.32478973269462585</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029756666666666" lon="-84.29155333333334">
+				<ele>832.1999999999999</ele>
+				<time>2026-10-05T21:58:45Z</time>
+				<extensions>
+					<speed>0.1492694467306137</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029761666666667" lon="-84.29155">
+				<ele>832.6999999999999</ele>
+				<time>2026-10-05T21:58:46Z</time>
+				<extensions>
+					<speed>0.15029889345169067</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029761666666667" lon="-84.29155">
+				<ele>832.6999999999999</ele>
+				<time>2026-10-05T21:58:46Z</time>
+				<extensions>
+					<speed>0.15029889345169067</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029768333333333" lon="-84.29154333333332">
+				<ele>832.4</ele>
+				<time>2026-10-05T21:58:47Z</time>
+				<extensions>
+					<speed>0.21206556260585785</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029768333333333" lon="-84.291555">
+				<ele>831.3</ele>
+				<time>2026-10-05T21:58:48Z</time>
+				<extensions>
+					<speed>0.007206111215054989</speed>
+				</extensions>
+			</trkpt>
+			<trkpt lat="10.029768333333333" lon="-84.29155833333334">
+				<ele>827.6999999999999</ele>
+				<time>2026-10-05T21:58:49Z</time>
+				<extensions>
+					<speed>0.0916205570101738</speed>
+				</extensions>
+			</trkpt>
+		</trkseg>
+	</trk>
+</gpx>
