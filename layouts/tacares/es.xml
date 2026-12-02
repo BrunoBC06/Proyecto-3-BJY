@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layouts>
+  <layout name="root">
+    <row>
+      <button type="picture" icon="camera_32x32"/>
+      <button type="textnote" icon="text_32x32"/>
+      <button type="voicerec" icon="voice_32x32"/>
+    </row>
+    <row><button type="tag" label="Hidrante"/><button type="tag" label="Parada de bus"/></row>
+    <row><button type="tag" label="Paso de cebra"/><button type="tag" label="Banca"/></row>
+    <row><button type="tag" label="Agua pública"/><button type="tag" label="Cajero"/></row>
+    <row><button type="tag" label="Recorrido peatonal"/></row>
+  </layout>
+</layouts>
