@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tacares en comunidad · Servicios y movilidad</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="estilo.css"></head><body>
+<header><a class="brand" href="./">TACARES <span>EN COMUNIDAD</span></a><span>Mapa participativo · Grecia, Costa Rica</span></header>
+<main><aside><p class="eyebrow">SERVICIOS Y MOVILIDAD</p><h1>Conocer el barrio.<br>Cuidar lo que compartimos.</h1>
+<p>Explore los servicios, el mobiliario y los recorridos registrados por la comunidad de Tacares.</p>
+<div id="stats" role="status" aria-live="polite">Cargando observaciones…</div>
+<label for="buscar">Buscar un lugar</label><input id="buscar" type="search" placeholder="Banca, parada, agua…">
+<label for="categoria">Tipo de observación</label><select id="categoria"><option value="">Todas las categorías</option></select>
+<label for="desde">Mostrar desde esta fecha</label><input type="date" id="desde"><label class="check"><input type="checkbox" id="sinfecha" checked> Incluir registros sin fecha</label>
+<label class="check"><input type="checkbox" id="historia" checked> Incluir datos históricos de octubre</label>
+<label class="check"><input type="checkbox" id="rutas" checked> Ver recorridos</label>
+<label class="check"><input type="checkbox" id="agrupar" checked> Agrupar puntos cercanos</label>
+<div class="actions"><button id="todo">Mostrar todo</button><button id="centrar" class="secondary">Centrar Tacares</button></div>
+<p class="notice">Cada registro conserva su fecha y procedencia. Los datos de octubre son una referencia histórica. La ubicación depende del GPS del dispositivo.</p>
+<details><summary>Leyenda y lectura del mapa</summary><div id="leyenda"></div><p>Los círculos numerados agrupan observaciones. Las líneas muestran recorridos y sus colores distinguen categorías. Seleccione un punto para consultar sus evidencias.</p></details>
+<p class="credits">Equipo BJY · Sistemas de Información Geográfica · TEC<br>Datos de campo del equipo. Mapa base © OpenStreetMap.</p>
+</aside><section class="maparea" aria-label="Mapa de Tacares"><div id="map"></div><div id="error" hidden role="alert"></div></section></main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script><script src="app.js"></script></body></html>
