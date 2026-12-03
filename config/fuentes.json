@@ -1,0 +1,89 @@
+{
+  "datos/historicos/Agua potable pública/Agua_potable_pública_2026-10-05_16-20-56.gpx": {
+    "titulo": "Agua potable pública",
+    "autor": "Bruno",
+    "origen": "historico",
+    "multimedia": [
+      {
+        "waypoint": 0,
+        "archivo": "agua.png"
+      }
+    ]
+  },
+  "datos/historicos/Banca acueducto/Banca_acueducto_2026-10-05_16-42-05.gpx": {
+    "titulo": "Banca acueducto",
+    "autor": "Jaiden",
+    "origen": "historico"
+  },
+  "datos/historicos/Cajero Copealianza/Cajero_Copealianza_2026-10-05_15-58-39.gpx": {
+    "titulo": "Cajero Copealianza",
+    "autor": "Bruno",
+    "origen": "historico",
+    "multimedia": [
+      {
+        "waypoint": 0,
+        "archivo": "cajero.png"
+      }
+    ]
+  },
+  "datos/historicos/Hidrante Tacares Sur/Hidrante_2026-10-05_16-30-34.gpx": {
+    "titulo": "Hidrante Tacares Sur",
+    "autor": "Yohan",
+    "origen": "historico",
+    "multimedia": [
+      {
+        "trk": 0,
+        "segmento": 0,
+        "archivo": "hidrante.png"
+      }
+    ]
+  },
+  "datos/historicos/Parada Buses y Taxis/Parada_buses_taxis_2026-10-05_16-06-20.gpx": {
+    "titulo": "Parada Buses y Taxis",
+    "autor": "Bruno",
+    "origen": "historico",
+    "multimedia": [
+      {
+        "waypoint": 0,
+        "archivo": "parada-buses-taxis.png"
+      }
+    ]
+  },
+  "datos/historicos/Parada Copealianza/Parada_Copealianza_2026-10-05_16-01-37.gpx": {
+    "titulo": "Parada Copealianza",
+    "autor": "Yohan",
+    "origen": "historico",
+    "multimedia": [
+      {
+        "waypoint": 0,
+        "archivo": "parada-norte.png"
+      }
+    ]
+  },
+  "datos/historicos/Parada Tacares-Alajuela/Parada_hacia_Grecia_2026-10-05_16-09-25.gpx": {
+    "titulo": "Parada Tacares-Alajuela",
+    "autor": "Sin atribución confirmada",
+    "origen": "historico"
+  },
+  "datos/historicos/Paso de Zebra Iglesia Tacares/Paso_de_Zebra_2026-10-05_16-43-31.gpx": {
+    "titulo": "Paso de Zebra Iglesia Tacares",
+    "autor": "Yohan",
+    "origen": "historico",
+    "multimedia": [
+      {
+        "waypoint": 0,
+        "archivo": "cruce-iglesia.png"
+      }
+    ]
+  },
+  "datos/historicos/Paso de Zebra Tacares centro/Paso_de_Zebra_2026-10-05_16-46-52.gpx": {
+    "titulo": "Paso de Zebra Tacares centro",
+    "autor": "Bruno",
+    "origen": "historico"
+  },
+  "datos/historicos/Ruta Bus, UCR a Grecia/Ruta_Bus,_UCR_a_Grecia_2026-10-05_17-12-19.gpx": {
+    "titulo": "Ruta Bus, UCR a Grecia",
+    "autor": "Jaiden",
+    "origen": "historico"
+  }
+}
