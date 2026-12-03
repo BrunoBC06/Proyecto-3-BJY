@@ -1,0 +1,1 @@
+# Python 3.11 o superior. El procesador GPX utiliza exclusivamente la biblioteca estándar.
