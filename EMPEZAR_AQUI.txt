@@ -1,0 +1,11 @@
+Revisión local del mapa de Tacares
+
+Desde la raíz del proyecto completo, con Python 3.11 o superior, ejecute:
+
+    python -m unittest discover -s tests -v
+    python scripts/procesar_gpx.py
+    python -m http.server 8000 --directory site
+
+Abra http://localhost:8000. El mapa base y las bibliotecas de visualización requieren conexión a internet. Para detener el servidor, presione Ctrl+C.
+
+Para comprobar el filtro temporal, seleccione el 1 de noviembre de 2026. Los registros de octubre deben desaparecer. Pulse «Mostrar todo» para recuperarlos.

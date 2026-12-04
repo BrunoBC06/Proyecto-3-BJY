@@ -1,0 +1,9 @@
+Evidencia de campo y validación del mapa
+
+Inventario. El resumen de site/resumen.json registra 8 puntos, 10 trazas y 6 fotografías correspondientes al 5 de octubre de 2026. Cinco fotografías están asociadas a puntos. La del hidrante de Tacares Sur se consulta al seleccionar su recorrido, ya que esa salida carece de un punto marcado.
+
+Depuración. Dos marcadores identificaban la misma parada. Se conservó el de las 16:06:24 y se retiró el de las 16:09:29. Ambos recorridos se mantienen porque documentan desplazamientos distintos.
+
+Pruebas. Las seis pruebas del procesador cubren coordenadas y segmentos, fechas y multimedia, archivos GPX inválidos, referencias externas o fuera de la carpeta de datos, eliminación de capturas y rechazo de entidades XML. Se reproducen desde la raíz con python -m unittest discover -s tests -v.
+
+Alcance. El inventario corresponde a la primera evaluación. La tercera requiere acreditar 10 puntos, 2 trazas y 3 fotografías o 2 audios capturados por distintos integrantes. En esta etapa quedan pendientes la evidencia de las nuevas salidas y la comprobación del envío desde Android hasta el mapa publicado.

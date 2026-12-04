@@ -1,0 +1,21 @@
+Guía de campo para mapear Tacares
+
+El mapa permite localizar paradas, cruces, bancas y servicios públicos, y consultar su estado en la fecha de cada visita.
+
+1. Prepare la salida. Active la ubicación en Android y seleccione la disposición Tacares en OSMTracker. Para descargarla, abra Ajustes > Buttons presets > Available layouts y seleccione la versión en español del repositorio de botones. La descarga requiere internet; el registro con GPS puede hacerse sin datos móviles.
+
+2. Registre el recorrido. Inicie una traza con un nombre que identifique la fecha y la zona. Mientras camina, el GPS dibuja la línea. Al llegar a un elemento, espere a que la ubicación se estabilice y pulse el botón correspondiente una vez.
+
+3. Documente la observación. Use Foto, Voz o Nota de texto para describir un detalle, por ejemplo «Banca frente a la plaza, con respaldo dañado». Cada pulsación puede crear un punto independiente. Detenga y guarde la traza al terminar.
+
+4. Envíe y consulte. Con conexión a internet, abra el menú de la traza y seleccione la carga a GitHub. En esta etapa el procesador lee archivos GPX dentro de datos/; si la aplicación entrega un ZIP, el GPX y los medios enlazados deben incorporarse allí conservando sus rutas. Tras la publicación, busque el lugar en el mapa y seleccione el punto o la línea para revisar la fecha y la evidencia.
+
+Repositorio del equipo
+https://github.com/BrunoBC06/Proyecto-3-BJY
+
+Dirección prevista del mapa
+https://brunobc06.github.io/Proyecto-3-BJY/
+
+La instalación descargable de los botones requiere publicar los metadatos
+correspondientes al repositorio y probarlos en Android. La etapa 13 contiene
+los ajustes y materiales adicionales para esa comprobación.
